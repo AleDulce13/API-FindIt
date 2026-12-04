@@ -6,9 +6,9 @@ WORKDIR /src
 
 COPY . .
 
-RUN dotnet restore "FindItAPI/FindItAPI.csproj"
+RUN dotnet restore "FindItAPI.csproj"
 
-RUN dotnet publish "FindItAPI/FindItAPI.csproj" \
+RUN dotnet publish "FindItAPI.csproj" \
     -c Release \
     -o /app/publish \
     --no-restore
