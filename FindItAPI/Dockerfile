@@ -4,11 +4,14 @@ FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 
 WORKDIR /src
 
+# Copiar todo el repositorio
 COPY . .
 
-RUN dotnet restore "FindItAPI.csproj"
+# Restaurar dependencias del proyecto API
+RUN dotnet restore "FindItAPI/FindItAPI.csproj"
 
-RUN dotnet publish "FindItAPI.csproj" \
+# Compilar y publicar
+RUN dotnet publish "FindItAPI/FindItAPI.csproj" \
     -c Release \
     -o /app/publish \
     --no-restore
