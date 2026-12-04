@@ -1,0 +1,17 @@
+C:\FindItAPI\FindIt-Aplicacion\bin\Debug\net8.0\FindIt-Aplicacion.deps.json
+C:\FindItAPI\FindIt-Aplicacion\bin\Debug\net8.0\FindIt-Aplicacion.runtimeconfig.json
+C:\FindItAPI\FindIt-Aplicacion\bin\Debug\net8.0\FindIt-Aplicacion.dll
+C:\FindItAPI\FindIt-Aplicacion\bin\Debug\net8.0\FindIt-Aplicacion.pdb
+C:\FindItAPI\FindIt-Aplicacion\bin\Debug\net8.0\FindIt-Dominio.dll
+C:\FindItAPI\FindIt-Aplicacion\bin\Debug\net8.0\FindIt-Dominio.pdb
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.csproj.AssemblyReference.cache
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.AssemblyInfoInputs.cache
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.AssemblyInfo.cs
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.csproj.CoreCompileInputs.cache
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-A.7D6268E0.Up2Date
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.dll
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\refint\FindIt-Aplicacion.dll
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.pdb
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.genruntimeconfig.cache
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\ref\FindIt-Aplicacion.dll

@@ -1,0 +1,14 @@
+C:\FindItAPI\FindIt-Dominio\bin\Debug\net8.0\FindIt-Dominio.deps.json
+C:\FindItAPI\FindIt-Dominio\bin\Debug\net8.0\FindIt-Dominio.runtimeconfig.json
+C:\FindItAPI\FindIt-Dominio\bin\Debug\net8.0\FindIt-Dominio.dll
+C:\FindItAPI\FindIt-Dominio\bin\Debug\net8.0\FindIt-Dominio.pdb
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.csproj.AssemblyReference.cache
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.AssemblyInfoInputs.cache
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.AssemblyInfo.cs
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.csproj.CoreCompileInputs.cache
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.dll
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\refint\FindIt-Dominio.dll
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.pdb
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.genruntimeconfig.cache
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\ref\FindIt-Dominio.dll

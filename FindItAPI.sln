@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindItAPI", "FindItAPI\FindItAPI.csproj", "{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindIt-Infraestructura", "FindIt-Infraestructura\FindIt-Infraestructura.csproj", "{46705599-9440-44F4-A754-078A20287242}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindIt-Dominio", "FindIt-Dominio\FindIt-Dominio.csproj", "{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindIt-Aplicacion", "FindIt-Aplicacion\FindIt-Aplicacion.csproj", "{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46705599-9440-44F4-A754-078A20287242}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46705599-9440-44F4-A754-078A20287242}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46705599-9440-44F4-A754-078A20287242}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46705599-9440-44F4-A754-078A20287242}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BADC0949-6530-4713-9DAB-B527ADF756C7}
+	EndGlobalSection
+EndGlobal

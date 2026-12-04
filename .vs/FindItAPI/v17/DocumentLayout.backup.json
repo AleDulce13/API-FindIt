@@ -1,0 +1,670 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\FindItAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\auth\\verificarcorreodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\auth\\verificarcorreodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\auth\\registroalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\auth\\registroalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\auth\\registroadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\auth\\registroadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|c:\\finditapi\\findit-dominio\\constants\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|solutionrelative:findit-dominio\\constants\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|c:\\finditapi\\findit-dominio\\entities\\comunidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|solutionrelative:findit-dominio\\entities\\comunidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\finditapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\finditapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\migrations\\finditdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\migrations\\finditdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\data\\adminsistemaseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\data\\adminsistemaseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\data\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\data\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|c:\\finditapi\\findit-dominio\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|solutionrelative:findit-dominio\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\controllers\\reportesusuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\controllers\\reportesusuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\services\\reporteusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\services\\reporteusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\reportesusuarios\\crearreporteusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\reportesusuarios\\crearreporteusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\interfaces\\icomunidadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\interfaces\\icomunidadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\interfaces\\ireporteusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\interfaces\\ireporteusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\data\\finditdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\data\\finditdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\services\\icomunidadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\services\\icomunidadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\services\\comunidadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\services\\comunidadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|c:\\finditapi\\findit-dominio\\entities\\reporteusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|solutionrelative:findit-dominio\\entities\\reporteusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\actualizarcomunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\actualizarcomunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\comunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\comunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\dtos\\crearcomunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\dtos\\crearcomunidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\controllers\\comunidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\controllers\\comunidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\repositories\\comunidadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\repositories\\comunidadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|c:\\finditapi\\findit-dominio\\findit-dominio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|solutionrelative:findit-dominio\\findit-dominio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|c:\\finditapi\\findit-aplicacion\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C544F3-DB65-4EA8-A1B9-995ABCD140AB}|FindIt-Aplicacion\\FindIt-Aplicacion.csproj|solutionrelative:findit-aplicacion\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|c:\\finditapi\\findit-dominio\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EC3886-C2AB-47FA-8E4F-5F9C1ADFF0F4}|FindIt-Dominio\\FindIt-Dominio.csproj|solutionrelative:findit-dominio\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 330,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Constants\\Roles.cs",
+              "RelativeDocumentMoniker": "FindIt-Dominio\\Constants\\Roles.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Dominio\\Constants\\Roles.cs",
+              "RelativeToolTip": "FindIt-Dominio\\Constants\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:49:58.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:35:52.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:35:37.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistroAdminDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:35:09.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistroAlumnoDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:34:34.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VerificarCorreoDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T06:09:00.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FindItAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FindItAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAKQBAAAAAAAAAAAqwKABAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:48:20.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Comunidad.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\Comunidad.cs",
+              "RelativeDocumentMoniker": "FindIt-Dominio\\Entities\\Comunidad.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\Comunidad.cs",
+              "RelativeToolTip": "FindIt-Dominio\\Entities\\Comunidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T05:42:11.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "FindItAPI\\appsettings.json",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\appsettings.json",
+              "RelativeToolTip": "FindItAPI\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T06:06:23.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FindItAPI\\Program.cs",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Program.cs",
+              "RelativeToolTip": "FindItAPI\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:00:39.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\IEmailService.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:35:46.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FindItDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Migrations\\FindItDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Migrations\\FindItDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Migrations\\FindItDbContextModelSnapshot.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Migrations\\FindItDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:10:39.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Services\\EmailService.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\EmailService.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Services\\EmailService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:38:17.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FindItAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FindItAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T07:10:57.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "FindItAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "FindItAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:10:43.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FindItAPI.http",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\FindItAPI.http",
+              "RelativeDocumentMoniker": "FindItAPI\\FindItAPI.http",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\FindItAPI.http",
+              "RelativeToolTip": "FindItAPI\\FindItAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-04T07:10:44.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
+              "RelativeDocumentMoniker": "..\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
+              "ToolTip": "C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
+              "RelativeToolTip": "..\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T06:08:24.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminSistemaSeeder.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\AdminSistemaSeeder.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Data\\AdminSistemaSeeder.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\AdminSistemaSeeder.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Data\\AdminSistemaSeeder.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAYwDkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:47:25.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleSeeder.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\RoleSeeder.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Data\\RoleSeeder.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\RoleSeeder.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Data\\RoleSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:51:26.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "FindIt-Dominio\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\Usuario.cs",
+              "RelativeToolTip": "FindIt-Dominio\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T05:44:38.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IComunidadRepository.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Interfaces\\IComunidadRepository.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\Interfaces\\IComunidadRepository.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\Interfaces\\IComunidadRepository.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\Interfaces\\IComunidadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:22:31.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IReporteUsuarioService.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Interfaces\\IReporteUsuarioService.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\Interfaces\\IReporteUsuarioService.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\Interfaces\\IReporteUsuarioService.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\Interfaces\\IReporteUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T00:09:29.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReportesUsuariosController.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\ReportesUsuariosController.cs",
+              "RelativeDocumentMoniker": "FindItAPI\\Controllers\\ReportesUsuariosController.cs",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Controllers\\ReportesUsuariosController.cs",
+              "RelativeToolTip": "FindItAPI\\Controllers\\ReportesUsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T02:05:14.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReporteUsuarioService.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\ReporteUsuarioService.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Services\\ReporteUsuarioService.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\ReporteUsuarioService.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Services\\ReporteUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T00:31:43.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FindItDbContext.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\FindItDbContext.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Data\\FindItDbContext.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\FindItDbContext.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Data\\FindItDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T05:46:17.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CrearReporteUsuarioDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ReportesUsuarios\\CrearReporteUsuarioDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\ReportesUsuarios\\CrearReporteUsuarioDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ReportesUsuarios\\CrearReporteUsuarioDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\ReportesUsuarios\\CrearReporteUsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T23:57:55.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ComunidadService.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\ComunidadService.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\Services\\ComunidadService.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\ComunidadService.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\Services\\ComunidadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:14:53.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IComunidadService.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\IComunidadService.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\Services\\IComunidadService.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\IComunidadService.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\Services\\IComunidadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:14:14.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReporteUsuario.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\ReporteUsuario.cs",
+              "RelativeDocumentMoniker": "FindIt-Dominio\\Entities\\ReporteUsuario.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\ReporteUsuario.cs",
+              "RelativeToolTip": "FindIt-Dominio\\Entities\\ReporteUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:20:17.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ActualizarComunidadDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ActualizarComunidadDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\ActualizarComunidadDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ActualizarComunidadDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\ActualizarComunidadDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:35:27.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ComunidadDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ComunidadDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\ComunidadDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ComunidadDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\ComunidadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:06:01.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CrearComunidadDto.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\CrearComunidadDto.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\CrearComunidadDto.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\CrearComunidadDto.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\CrearComunidadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:06:30.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ComunidadesController.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\ComunidadesController.cs",
+              "RelativeDocumentMoniker": "FindItAPI\\Controllers\\ComunidadesController.cs",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Controllers\\ComunidadesController.cs",
+              "RelativeToolTip": "FindItAPI\\Controllers\\ComunidadesController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:16:22.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "FindItAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "FindItAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:34:30.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ComunidadRepository.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Repositories\\ComunidadRepository.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Repositories\\ComunidadRepository.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Repositories\\ComunidadRepository.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Repositories\\ComunidadRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T05:51:13.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FindIt-Dominio.csproj",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj",
+              "RelativeDocumentMoniker": "FindIt-Dominio\\FindIt-Dominio.csproj",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj",
+              "RelativeToolTip": "FindIt-Dominio\\FindIt-Dominio.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T06:15:19.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Class1.cs",
+              "RelativeDocumentMoniker": "FindIt-Aplicacion\\Class1.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Aplicacion\\Class1.cs",
+              "RelativeToolTip": "FindIt-Aplicacion\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T00:38:38.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Class1.cs",
+              "RelativeDocumentMoniker": "FindIt-Dominio\\Class1.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Dominio\\Class1.cs",
+              "RelativeToolTip": "FindIt-Dominio\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T00:35:08.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Class1.cs",
+              "RelativeDocumentMoniker": "FindIt-Infraestructura\\Class1.cs",
+              "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Class1.cs",
+              "RelativeToolTip": "FindIt-Infraestructura\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T00:34:28.928Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 70,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
