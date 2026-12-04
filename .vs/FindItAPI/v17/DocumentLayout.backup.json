@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\FindItAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -165,11 +169,24 @@
       "DocumentGroups": [
         {
           "DockedHeight": 330,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "FindItAPI\\Dockerfile",
+              "ToolTip": "C:\\FindItAPI\\FindItAPI\\Dockerfile",
+              "RelativeToolTip": "FindItAPI\\Dockerfile",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAABoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T16:29:10.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Roles.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Constants\\Roles.cs",
               "RelativeDocumentMoniker": "FindIt-Dominio\\Constants\\Roles.cs",
@@ -177,12 +194,11 @@
               "RelativeToolTip": "FindIt-Dominio\\Constants\\Roles.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T15:49:58.862Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T15:49:58.862Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AuthResponseDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
@@ -190,12 +206,11 @@
               "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\AuthResponseDto.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T16:35:52.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T16:35:52.474Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
@@ -203,12 +218,11 @@
               "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\LoginDto.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T16:35:37.481Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T16:35:37.481Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "RegistroAdminDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
@@ -216,12 +230,11 @@
               "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAdminDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T16:35:09.097Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T16:35:09.097Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "RegistroAlumnoDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
@@ -229,12 +242,11 @@
               "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\RegistroAlumnoDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T16:34:34.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T16:34:34.654Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "VerificarCorreoDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
@@ -242,12 +254,11 @@
               "RelativeToolTip": "FindIt-Aplicacion\\DTOs\\Auth\\VerificarCorreoDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T06:09:00.082Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T06:09:00.082Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "FindItAPI\\Controllers\\AuthController.cs",
@@ -260,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Comunidad.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\Comunidad.cs",
               "RelativeDocumentMoniker": "FindIt-Dominio\\Entities\\Comunidad.cs",
@@ -268,12 +279,11 @@
               "RelativeToolTip": "FindIt-Dominio\\Entities\\Comunidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T05:42:11.277Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T05:42:11.277Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\appsettings.json",
               "RelativeDocumentMoniker": "FindItAPI\\appsettings.json",
@@ -281,12 +291,11 @@
               "RelativeToolTip": "FindItAPI\\appsettings.json",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-30T06:06:23.418Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T06:06:23.418Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Program.cs",
               "RelativeDocumentMoniker": "FindItAPI\\Program.cs",
@@ -298,7 +307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "IEmailService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\IEmailService.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\Services\\IEmailService.cs",
@@ -310,7 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "FindItDbContextModelSnapshot.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Migrations\\FindItDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Migrations\\FindItDbContextModelSnapshot.cs",
@@ -322,7 +331,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "EmailService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\EmailService.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Services\\EmailService.cs",
@@ -334,7 +343,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "FindItAPI\\Properties\\launchSettings.json",
@@ -346,7 +355,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "WeatherForecast.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\WeatherForecast.cs",
               "RelativeDocumentMoniker": "FindItAPI\\WeatherForecast.cs",
@@ -358,7 +367,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "FindItAPI.http",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\FindItAPI.http",
               "RelativeDocumentMoniker": "FindItAPI\\FindItAPI.http",
@@ -370,7 +379,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "secrets.json",
               "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
               "RelativeDocumentMoniker": "..\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
@@ -382,7 +391,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "AdminSistemaSeeder.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\AdminSistemaSeeder.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Data\\AdminSistemaSeeder.cs",
@@ -394,7 +403,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "RoleSeeder.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\RoleSeeder.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Data\\RoleSeeder.cs",
@@ -406,7 +415,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\Usuario.cs",
               "RelativeDocumentMoniker": "FindIt-Dominio\\Entities\\Usuario.cs",
@@ -418,7 +427,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "IComunidadRepository.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Interfaces\\IComunidadRepository.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\Interfaces\\IComunidadRepository.cs",
@@ -430,7 +439,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "IReporteUsuarioService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Interfaces\\IReporteUsuarioService.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\Interfaces\\IReporteUsuarioService.cs",
@@ -442,7 +451,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "ReportesUsuariosController.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\ReportesUsuariosController.cs",
               "RelativeDocumentMoniker": "FindItAPI\\Controllers\\ReportesUsuariosController.cs",
@@ -454,7 +463,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "ReporteUsuarioService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\ReporteUsuarioService.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Services\\ReporteUsuarioService.cs",
@@ -466,7 +475,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "FindItDbContext.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Data\\FindItDbContext.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Data\\FindItDbContext.cs",
@@ -478,7 +487,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "CrearReporteUsuarioDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ReportesUsuarios\\CrearReporteUsuarioDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\ReportesUsuarios\\CrearReporteUsuarioDto.cs",
@@ -490,7 +499,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "ComunidadService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\ComunidadService.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\Services\\ComunidadService.cs",
@@ -502,7 +511,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "IComunidadService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Services\\IComunidadService.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\Services\\IComunidadService.cs",
@@ -514,7 +523,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "ReporteUsuario.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Entities\\ReporteUsuario.cs",
               "RelativeDocumentMoniker": "FindIt-Dominio\\Entities\\ReporteUsuario.cs",
@@ -526,7 +535,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "ActualizarComunidadDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ActualizarComunidadDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\ActualizarComunidadDto.cs",
@@ -538,7 +547,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "ComunidadDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\ComunidadDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\ComunidadDto.cs",
@@ -550,7 +559,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "CrearComunidadDto.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\DTOs\\CrearComunidadDto.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\DTOs\\CrearComunidadDto.cs",
@@ -562,7 +571,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "ComunidadesController.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\ComunidadesController.cs",
               "RelativeDocumentMoniker": "FindItAPI\\Controllers\\ComunidadesController.cs",
@@ -574,7 +583,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "FindItAPI\\Controllers\\WeatherForecastController.cs",
@@ -586,7 +595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "ComunidadRepository.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Repositories\\ComunidadRepository.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Repositories\\ComunidadRepository.cs",
@@ -598,7 +607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "FindIt-Dominio.csproj",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj",
               "RelativeDocumentMoniker": "FindIt-Dominio\\FindIt-Dominio.csproj",
@@ -610,7 +619,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Aplicacion\\Class1.cs",
               "RelativeDocumentMoniker": "FindIt-Aplicacion\\Class1.cs",
@@ -622,7 +631,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Dominio\\Class1.cs",
               "RelativeDocumentMoniker": "FindIt-Dominio\\Class1.cs",
@@ -634,7 +643,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Class1.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Class1.cs",

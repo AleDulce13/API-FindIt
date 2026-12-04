@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FindItAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff971c3fa9efbf54556c844b1602d53bf008cf57")]
 [assembly: System.Reflection.AssemblyProductAttribute("FindItAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FindItAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
