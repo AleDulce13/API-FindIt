@@ -9,7 +9,6 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
-
 using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -76,6 +75,12 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
+// SWAGGER HABILITADO EN TODOS LOS ENTORNOS
+app.UseSwagger();
+app.UseSwaggerUI();
+
+app.UseHttpsRedirection();
+
 // CREAR ROLES Y CUENTA PRINCIPAL
 using (var scope = app.Services.CreateScope())
 {
@@ -87,23 +92,12 @@ using (var scope = app.Services.CreateScope())
     var userManager = services
         .GetRequiredService<UserManager<Usuario>>();
 
-    // CREAR LOS ROLES
     await RoleSeeder.SeedRolesAsync(roleManager);
 
-    // CREAR ADMINISTRADOR DEL SISTEMA
     await AdminSistemaSeeder.SeedAdminSistemaAsync(
         userManager,
         builder.Configuration);
 }
-
-// SWAGGER
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
-
-app.UseHttpsRedirection();
 
 // AUTENTICACION Y AUTORIZACION
 app.UseAuthentication();
