@@ -22,6 +22,21 @@ namespace FindIt_Dominio.Entities
 
         public double? Longitud { get; set; }
 
+        public string? Descripcion { get; set; }
+
+        public string? Logo { get; set; }
+
+        public string? Imagen { get; set; }
+
         public bool Activa { get; set; } = true;
-    }
+
+        // Usuarios que pertenecen a la comunidad
+        public ICollection<Usuario> Miembros { get; set; }
+            = new List<Usuario>();
+
+        // Administrador que creó la comunidad
+        public string? AdministradorCreadorId { get; set; }
+
+        public Usuario? AdministradorCreador { get; set; }
+    
 }

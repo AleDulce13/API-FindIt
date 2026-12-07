@@ -44,6 +44,28 @@ namespace FindIt_Infraestructura.Data
                 .WithMany()
                 .HasForeignKey(r => r.UsuarioReportadoId)
                 .OnDelete(DeleteBehavior.Restrict);
+
+            // RELACIÓN ENTRE COMUNIDAD Y USUARIOS
+            builder.Entity<Comunidad>()
+                .HasMany(c => c.Miembros)
+                .WithOne()
+                .HasForeignKey(u => u.ComunidadId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+
+            builder.Entity<Usuario>()
+                .HasOne(u => u.Comunidad)
+                .WithMany(c => c.Miembros)
+                .HasForeignKey(u => u.ComunidadId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<Comunidad>()
+                .HasOne(c => c.AdministradorCreador)
+                .WithMany(u => u.ComunidadesCreadas)
+                .HasForeignKey(c => c.AdministradorCreadorId)
+                .OnDelete(DeleteBehavior.SetNull);
+
+
         }
     }
 }

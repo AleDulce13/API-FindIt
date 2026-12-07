@@ -12,3 +12,4 @@ C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\refint\FindIt-Dominio.dll
 C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.pdb
 C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.genruntimeconfig.cache
 C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\ref\FindIt-Dominio.dll
+C:\FindItAPI\FindIt-Dominio\obj\Debug\net8.0\FindIt-Dominio.sourcelink.json

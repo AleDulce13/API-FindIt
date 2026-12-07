@@ -15,3 +15,4 @@ C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\refint\FindIt-Aplicacion.dll
 C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.pdb
 C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.genruntimeconfig.cache
 C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\ref\FindIt-Aplicacion.dll
+C:\FindItAPI\FindIt-Aplicacion\obj\Debug\net8.0\FindIt-Aplicacion.sourcelink.json

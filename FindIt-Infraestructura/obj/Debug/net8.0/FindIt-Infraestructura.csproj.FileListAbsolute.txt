@@ -17,3 +17,4 @@ C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\refint\FindIt-Infraestructu
 C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.pdb
 C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.genruntimeconfig.cache
 C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\ref\FindIt-Infraestructura.dll
+C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.sourcelink.json

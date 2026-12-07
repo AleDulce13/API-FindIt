@@ -11,6 +11,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 
+
 var builder = WebApplication.CreateBuilder(args);
 
 // CONEXION A POSTGRESQL
@@ -66,12 +67,44 @@ builder.Services.AddScoped<IComunidadService, ComunidadService>();
 builder.Services.AddScoped<IEmailService, EmailService>();
 builder.Services.AddScoped<IReporteUsuarioService, ReporteUsuarioService>();
 
+// ALMACENAMIENTO DE IMAGENES EN CLOUDINARY
+builder.Services.AddScoped<
+    IAlmacenamientoArchivos,
+    CloudinaryStorageService
+>();
+
 // CONTROLADORES
 builder.Services.AddControllers();
 
 // SWAGGER
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.AddSecurityDefinition("Bearer", new Microsoft.OpenApi.Models.OpenApiSecurityScheme
+    {
+        Name = "Authorization",
+        Type = Microsoft.OpenApi.Models.SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        In = Microsoft.OpenApi.Models.ParameterLocation.Header,
+        Description = "Introduce tu token JWT. Ejemplo: Bearer eyJhbGciOi..."
+    });
+
+    options.AddSecurityRequirement(new Microsoft.OpenApi.Models.OpenApiSecurityRequirement
+    {
+        {
+            new Microsoft.OpenApi.Models.OpenApiSecurityScheme
+            {
+                Reference = new Microsoft.OpenApi.Models.OpenApiReference
+                {
+                    Type = Microsoft.OpenApi.Models.ReferenceType.SecurityScheme,
+                    Id = "Bearer"
+                }
+            },
+            Array.Empty<string>()
+        }
+    });
+});
 
 var app = builder.Build();
 
@@ -100,6 +133,7 @@ using (var scope = app.Services.CreateScope())
 }
 
 // AUTENTICACION Y AUTORIZACION
+app.UseStaticFiles();
 app.UseAuthentication();
 app.UseAuthorization();
 

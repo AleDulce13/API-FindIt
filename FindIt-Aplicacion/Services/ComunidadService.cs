@@ -18,25 +18,40 @@ namespace FindIt_Aplicacion.Services
             _repository = repository;
         }
 
-        // OBTENER TODAS LAS COMUNIDADES ACTIVAS
+        // CONVERTIR ENTIDAD A DTO
+        private ComunidadDto Mapear(Comunidad c)
+        {
+            return new ComunidadDto
+            {
+                Id = c.Id,
+                Nombre = c.Nombre,
+                Institucion = c.Institucion,
+                DominioCorreo = c.DominioCorreo,
+                Ubicacion = c.Ubicacion,
+                Latitud = c.Latitud,
+                Longitud = c.Longitud,
+                Descripcion = c.Descripcion,
+                Logo = c.Logo,
+                Imagen = c.Imagen,
+
+                // Contar alumnos activos y con correo verificado
+                Miembros = c.Miembros.Count(u =>
+                    u.Activo && u.EmailConfirmed)
+            };
+        }
+
+        // OBTENER TODAS LAS COMUNIDADES
         public async Task<List<ComunidadDto>> ObtenerTodasAsync()
         {
             var comunidades = await _repository.ObtenerTodasAsync();
 
             return comunidades
                 .Where(c => c.Activa)
-                .Select(c => new ComunidadDto
-                {
-                    Id = c.Id,
-                    Nombre = c.Nombre,
-                    Institucion = c.Institucion,
-                    DominioCorreo = c.DominioCorreo,
-                    Ubicacion = c.Ubicacion
-                })
+                .Select(Mapear)
                 .ToList();
         }
 
-        // OBTENER UNA COMUNIDAD POR ID
+        // OBTENER UNA COMUNIDAD
         public async Task<ComunidadDto?> ObtenerPorIdAsync(int id)
         {
             var comunidad = await _repository.ObtenerPorIdAsync(id);
@@ -44,18 +59,11 @@ namespace FindIt_Aplicacion.Services
             if (comunidad == null || !comunidad.Activa)
                 return null;
 
-            return new ComunidadDto
-            {
-                Id = comunidad.Id,
-                Nombre = comunidad.Nombre,
-                Institucion = comunidad.Institucion,
-                DominioCorreo = comunidad.DominioCorreo,
-                Ubicacion = comunidad.Ubicacion
-            };
+            return Mapear(comunidad);
         }
 
         // CREAR COMUNIDAD
-        public async Task<ComunidadDto> CrearAsync(CrearComunidadDto dto)
+        public async Task<ComunidadDto> CrearAsync(CrearComunidadDto dto,string administradorId)
         {
             var comunidad = new Comunidad
             {
@@ -65,21 +73,19 @@ namespace FindIt_Aplicacion.Services
                 Ubicacion = dto.Ubicacion,
                 Latitud = dto.Latitud,
                 Longitud = dto.Longitud,
-                Activa = true
+                Descripcion = dto.Descripcion,
+                Logo = dto.Logo,
+                Imagen = dto.Imagen,
+                Activa = true,
+
+                // Administrador que creó la comunidad
+                AdministradorCreadorId = administradorId
             };
 
             var creada = await _repository.CrearAsync(comunidad);
 
-            return new ComunidadDto
-            {
-                Id = creada.Id,
-                Nombre = creada.Nombre,
-                Institucion = creada.Institucion,
-                DominioCorreo = creada.DominioCorreo,
-                Ubicacion = creada.Ubicacion
-            };
+            return Mapear(creada);
         }
-
 
         // ACTUALIZAR COMUNIDAD
         public async Task ActualizarAsync(
@@ -89,7 +95,8 @@ namespace FindIt_Aplicacion.Services
             var comunidad = await _repository.ObtenerPorIdAsync(id);
 
             if (comunidad == null || !comunidad.Activa)
-                throw new KeyNotFoundException("Comunidad no encontrada.");
+                throw new KeyNotFoundException(
+                    "Comunidad no encontrada.");
 
             comunidad.Nombre = dto.Nombre;
             comunidad.Institucion = dto.Institucion;
@@ -97,10 +104,12 @@ namespace FindIt_Aplicacion.Services
             comunidad.Ubicacion = dto.Ubicacion;
             comunidad.Latitud = dto.Latitud;
             comunidad.Longitud = dto.Longitud;
+            comunidad.Descripcion = dto.Descripcion;
+            comunidad.Logo = dto.Logo;
+            comunidad.Imagen = dto.Imagen;
 
             await _repository.ActualizarAsync(comunidad);
         }
-
 
         // ELIMINAR COMUNIDAD
         public async Task EliminarAsync(int id)

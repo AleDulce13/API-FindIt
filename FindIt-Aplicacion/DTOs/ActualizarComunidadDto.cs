@@ -19,5 +19,11 @@ namespace FindIt_Aplicacion.DTOs
         public double? Latitud { get; set; }
 
         public double? Longitud { get; set; }
+
+        public string? Descripcion { get; set; }
+
+        public string? Logo { get; set; }
+
+        public string? Imagen { get; set; }
     }
 }

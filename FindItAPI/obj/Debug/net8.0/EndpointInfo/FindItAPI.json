@@ -146,19 +146,71 @@
         ],
         "requestBody": {
           "content": {
-            "application/json": {
+            "multipart/form-data": {
               "schema": {
-                "$ref": "#/components/schemas/CrearComunidadDto"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CrearComunidadDto"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/CrearComunidadDto"
+                "type": "object",
+                "properties": {
+                  "Nombre": {
+                    "type": "string"
+                  },
+                  "Institucion": {
+                    "type": "string"
+                  },
+                  "DominioCorreo": {
+                    "type": "string"
+                  },
+                  "Ubicacion": {
+                    "type": "string"
+                  },
+                  "Latitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Longitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Descripcion": {
+                    "type": "string"
+                  },
+                  "Logo": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Imagen": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Nombre": {
+                  "style": "form"
+                },
+                "Institucion": {
+                  "style": "form"
+                },
+                "DominioCorreo": {
+                  "style": "form"
+                },
+                "Ubicacion": {
+                  "style": "form"
+                },
+                "Latitud": {
+                  "style": "form"
+                },
+                "Longitud": {
+                  "style": "form"
+                },
+                "Descripcion": {
+                  "style": "form"
+                },
+                "Logo": {
+                  "style": "form"
+                },
+                "Imagen": {
+                  "style": "form"
+                }
               }
             }
           }
@@ -209,19 +261,71 @@
         ],
         "requestBody": {
           "content": {
-            "application/json": {
+            "multipart/form-data": {
               "schema": {
-                "$ref": "#/components/schemas/ActualizarComunidadDto"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ActualizarComunidadDto"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/ActualizarComunidadDto"
+                "type": "object",
+                "properties": {
+                  "Nombre": {
+                    "type": "string"
+                  },
+                  "Institucion": {
+                    "type": "string"
+                  },
+                  "DominioCorreo": {
+                    "type": "string"
+                  },
+                  "Ubicacion": {
+                    "type": "string"
+                  },
+                  "Latitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Longitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Descripcion": {
+                    "type": "string"
+                  },
+                  "Logo": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Imagen": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Nombre": {
+                  "style": "form"
+                },
+                "Institucion": {
+                  "style": "form"
+                },
+                "DominioCorreo": {
+                  "style": "form"
+                },
+                "Ubicacion": {
+                  "style": "form"
+                },
+                "Latitud": {
+                  "style": "form"
+                },
+                "Longitud": {
+                  "style": "form"
+                },
+                "Descripcion": {
+                  "style": "form"
+                },
+                "Logo": {
+                  "style": "form"
+                },
+                "Imagen": {
+                  "style": "form"
+                }
               }
             }
           }
@@ -327,70 +431,6 @@
   },
   "components": {
     "schemas": {
-      "ActualizarComunidadDto": {
-        "type": "object",
-        "properties": {
-          "nombre": {
-            "type": "string",
-            "nullable": true
-          },
-          "institucion": {
-            "type": "string",
-            "nullable": true
-          },
-          "dominioCorreo": {
-            "type": "string",
-            "nullable": true
-          },
-          "ubicacion": {
-            "type": "string",
-            "nullable": true
-          },
-          "latitud": {
-            "type": "number",
-            "format": "double",
-            "nullable": true
-          },
-          "longitud": {
-            "type": "number",
-            "format": "double",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "CrearComunidadDto": {
-        "type": "object",
-        "properties": {
-          "nombre": {
-            "type": "string",
-            "nullable": true
-          },
-          "institucion": {
-            "type": "string",
-            "nullable": true
-          },
-          "dominioCorreo": {
-            "type": "string",
-            "nullable": true
-          },
-          "ubicacion": {
-            "type": "string",
-            "nullable": true
-          },
-          "latitud": {
-            "type": "number",
-            "format": "double",
-            "nullable": true
-          },
-          "longitud": {
-            "type": "number",
-            "format": "double",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
       "CrearReporteUsuarioDto": {
         "required": [
           "descripcion",
@@ -553,6 +593,19 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Introduce tu token JWT. Ejemplo: Bearer eyJhbGciOi...",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

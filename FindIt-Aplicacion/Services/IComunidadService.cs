@@ -14,7 +14,7 @@ namespace FindIt_Aplicacion.Services
 
         Task<ComunidadDto?> ObtenerPorIdAsync(int id);
 
-        Task<ComunidadDto> CrearAsync(CrearComunidadDto dto);
+        Task<ComunidadDto> CrearAsync(CrearComunidadDto dto,string administradorId);
 
         Task ActualizarAsync(int id, ActualizarComunidadDto dto);
 

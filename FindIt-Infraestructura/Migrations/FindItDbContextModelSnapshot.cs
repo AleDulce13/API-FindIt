@@ -33,8 +33,17 @@ namespace FindIt_Infraestructura.Migrations
                     b.Property<bool>("Activa")
                         .HasColumnType("boolean");
 
+                    b.Property<string>("AdministradorCreadorId")
+                        .HasColumnType("text");
+
+                    b.Property<string>("Descripcion")
+                        .HasColumnType("text");
+
                     b.Property<string>("DominioCorreo")
                         .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Imagen")
                         .HasColumnType("text");
 
                     b.Property<string>("Institucion")
@@ -43,6 +52,9 @@ namespace FindIt_Infraestructura.Migrations
 
                     b.Property<double?>("Latitud")
                         .HasColumnType("double precision");
+
+                    b.Property<string>("Logo")
+                        .HasColumnType("text");
 
                     b.Property<double?>("Longitud")
                         .HasColumnType("double precision");
@@ -56,6 +68,8 @@ namespace FindIt_Infraestructura.Migrations
                         .HasColumnType("text");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("AdministradorCreadorId");
 
                     b.ToTable("Comunidades");
                 });
@@ -329,6 +343,16 @@ namespace FindIt_Infraestructura.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
+            modelBuilder.Entity("FindIt_Dominio.Entities.Comunidad", b =>
+                {
+                    b.HasOne("FindIt_Dominio.Entities.Usuario", "AdministradorCreador")
+                        .WithMany("ComunidadesCreadas")
+                        .HasForeignKey("AdministradorCreadorId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("AdministradorCreador");
+                });
+
             modelBuilder.Entity("FindIt_Dominio.Entities.ReporteUsuario", b =>
                 {
                     b.HasOne("FindIt_Dominio.Entities.Comunidad", "Comunidad")
@@ -359,8 +383,9 @@ namespace FindIt_Infraestructura.Migrations
             modelBuilder.Entity("FindIt_Dominio.Entities.Usuario", b =>
                 {
                     b.HasOne("FindIt_Dominio.Entities.Comunidad", "Comunidad")
-                        .WithMany()
-                        .HasForeignKey("ComunidadId");
+                        .WithMany("Miembros")
+                        .HasForeignKey("ComunidadId")
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.Navigation("Comunidad");
                 });
@@ -414,6 +439,16 @@ namespace FindIt_Infraestructura.Migrations
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("FindIt_Dominio.Entities.Comunidad", b =>
+                {
+                    b.Navigation("Miembros");
+                });
+
+            modelBuilder.Entity("FindIt_Dominio.Entities.Usuario", b =>
+                {
+                    b.Navigation("ComunidadesCreadas");
                 });
 #pragma warning restore 612, 618
         }

@@ -23,7 +23,8 @@ namespace FindIt_Infraestructura.Repositories
         public async Task<List<Comunidad>> ObtenerTodasAsync()
         {
             return await _context.Comunidades
-                .AsNoTracking()
+                .Include(c => c.Miembros)
+                .Where(c => c.Activa)
                 .ToListAsync();
         }
 
@@ -31,6 +32,7 @@ namespace FindIt_Infraestructura.Repositories
         public async Task<Comunidad?> ObtenerPorIdAsync(int id)
         {
             return await _context.Comunidades
+                .Include(c => c.Miembros)
                 .FirstOrDefaultAsync(c => c.Id == id);
         }
 
