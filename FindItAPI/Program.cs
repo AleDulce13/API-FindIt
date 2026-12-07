@@ -11,7 +11,6 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 
-
 var builder = WebApplication.CreateBuilder(args);
 
 // CONEXION A POSTGRESQL
@@ -59,6 +58,18 @@ builder.Services.AddAuthentication(options =>
 
         ClockSkew = TimeSpan.Zero
     };
+});
+
+// CONFIGURACION CORS
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("FindItPolicy", policy =>
+    {
+        policy
+            .WithOrigins("http://localhost:4200")
+            .AllowAnyHeader()
+            .AllowAnyMethod();
+    });
 });
 
 // REGISTRO DE REPOSITORIOS Y SERVICIOS
@@ -114,6 +125,13 @@ app.UseSwaggerUI();
 
 app.UseHttpsRedirection();
 
+// ARCHIVOS ESTATICOS
+app.UseStaticFiles();
+
+// CORS
+app.UseRouting();
+app.UseCors("FindItPolicy");
+
 // CREAR ROLES Y CUENTA PRINCIPAL
 using (var scope = app.Services.CreateScope())
 {
@@ -133,7 +151,6 @@ using (var scope = app.Services.CreateScope())
 }
 
 // AUTENTICACION Y AUTORIZACION
-app.UseStaticFiles();
 app.UseAuthentication();
 app.UseAuthorization();
 
