@@ -38,5 +38,6 @@ namespace FindIt_Dominio.Entities
         public string? AdministradorCreadorId { get; set; }
 
         public Usuario? AdministradorCreador { get; set; }
+    }
     
 }
