@@ -68,7 +68,9 @@ namespace FindIt_Aplicacion.Services
                 throw;
             }
 
-            return MapearReporte(reporte);
+            var reporteCompleto = await _repository.ObtenerPorIdAsync(reporte.Id);
+
+            return MapearReporte(reporteCompleto ?? reporte);
         }
 
         // OBTENER REPORTES DE UNA COMUNIDAD
@@ -202,7 +204,9 @@ namespace FindIt_Aplicacion.Services
                 FechaPublicacion = reporte.FechaPublicacion,
                 Estado = reporte.Estado,
                 UsuarioId = reporte.UsuarioId,
-                NombreUsuario = reporte.Usuario?.NombreCompleto ?? "",
+
+                NombreUsuario = reporte.Usuario?.NombreCompleto ?? "Usuario",
+
                 ComunidadId = reporte.ComunidadId
             };
         }

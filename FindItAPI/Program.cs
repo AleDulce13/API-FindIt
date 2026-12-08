@@ -82,6 +82,8 @@ builder.Services.AddScoped<IAlmacenamientoArchivos,CloudinaryStorageService>();
 builder.Services.AddScoped<IReporteRepository, ReporteRepository>();
 builder.Services.AddScoped<IReporteService, ReporteService>();
 builder.Services.AddScoped<IAlmacenamientoArchivos, CloudinaryStorageService>();
+builder.Services.AddScoped<IDispositivoNotificacionRepository, DispositivoNotificacionRepository>();
+builder.Services.AddScoped<INotificacionService, NotificacionService>();
 
 // ALMACENAMIENTO DE IMAGENES EN CLOUDINARY
 builder.Services.AddScoped<

@@ -223,6 +223,48 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "FindItAPI.Controllers.NotificacionesController",
+    "Method": "EliminarDispositivo",
+    "RelativePath": "api/Notificaciones/eliminar-dispositivo/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FindItAPI.Controllers.NotificacionesController",
+    "Method": "ObtenerMisDispositivos",
+    "RelativePath": "api/Notificaciones/mis-dispositivos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FindItAPI.Controllers.NotificacionesController",
+    "Method": "RegistrarDispositivo",
+    "RelativePath": "api/Notificaciones/registrar-dispositivo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "FindIt_Aplicacion.DTOs.Notificaciones.RegistrarDispositivoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "FindItAPI.Controllers.ReportesController",
     "Method": "Crear",
     "RelativePath": "api/Reportes",

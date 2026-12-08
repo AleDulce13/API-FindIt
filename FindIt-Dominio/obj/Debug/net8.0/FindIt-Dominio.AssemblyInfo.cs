@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FindIt-Dominio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6ebd5d7570396925b2909c5ebcf58b066c65fda")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+175a3978eac3740fb6382e7e1238f232094cda8d")]
 [assembly: System.Reflection.AssemblyProductAttribute("FindIt-Dominio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FindIt-Dominio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

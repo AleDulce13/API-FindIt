@@ -23,6 +23,8 @@ namespace FindIt_Infraestructura.Data
 
         public DbSet<Reporte> Reportes { get; set; }
 
+        public DbSet<DispositivoNotificacion> DispositivosNotificacion { get; set; }
+
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
@@ -79,6 +81,38 @@ namespace FindIt_Infraestructura.Data
                 .WithMany()
                 .HasForeignKey(r => r.ComunidadId)
                 .OnDelete(DeleteBehavior.Restrict);
+
+
+            builder.Entity<DispositivoNotificacion>(entity =>
+            {
+                entity.HasKey(d => d.Id);
+
+                entity.Property(d => d.UsuarioId)
+                    .IsRequired();
+
+                entity.Property(d => d.FcmInstallationId)
+                    .IsRequired()
+                    .HasMaxLength(500);
+
+                entity.Property(d => d.Plataforma)
+                    .IsRequired()
+                    .HasMaxLength(30);
+
+                entity.Property(d => d.FechaRegistro)
+                    .IsRequired();
+
+                entity.Property(d => d.Activo)
+                    .IsRequired();
+
+                entity.HasOne(d => d.Usuario)
+                    .WithMany()
+                    .HasForeignKey(d => d.UsuarioId)
+                    .OnDelete(DeleteBehavior.Cascade);
+
+                // EVITA REGISTRAR DOS VECES LA MISMA INSTALACION
+                entity.HasIndex(d => d.FcmInstallationId)
+                    .IsUnique();
+            });
 
         }
     }
