@@ -4,6 +4,8 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net;
+using System.Net.Http.Headers;
+using System.Net.Http.Json;
 using System.Net.Mail;
 using System.Text;
 using System.Threading.Tasks;
@@ -13,66 +15,96 @@ namespace FindIt_Infraestructura.Services
     public class EmailService : IEmailService
     {
         private readonly IConfiguration _configuration;
+        private readonly HttpClient _httpClient;
 
-        public EmailService(IConfiguration configuration)
+        public EmailService(
+            IConfiguration configuration,
+            HttpClient httpClient)
         {
             _configuration = configuration;
+            _httpClient = httpClient;
         }
 
         public async Task EnviarCodigoVerificacionAsync(
             string correo,
             string codigo)
         {
+            string apiKey = _configuration[
+                "EmailSettings:ApiKey"];
+
             string correoEmisor = _configuration[
                 "EmailSettings:Correo"];
 
-            string password = _configuration[
-                "EmailSettings:PasswordAplicacion"];
+            if (string.IsNullOrWhiteSpace(apiKey))
+            {
+                throw new Exception(
+                    "No se encontró EmailSettings:ApiKey.");
+            }
 
             if (string.IsNullOrWhiteSpace(correoEmisor))
+            {
                 throw new Exception(
-                    "No se encontró EmailSettings:Correo en la configuración.");
-
-            if (string.IsNullOrWhiteSpace(password))
-                throw new Exception(
-                    "No se encontró EmailSettings:PasswordAplicacion en la configuración.");
+                    "No se encontró EmailSettings:Correo.");
+            }
 
             try
             {
-                using var mensaje = new MailMessage();
+                _httpClient.DefaultRequestHeaders.Authorization =
+                    new AuthenticationHeaderValue(
+                        "Bearer",
+                        apiKey.Trim());
 
-                mensaje.From = new MailAddress(correoEmisor);
-                mensaje.To.Add(correo);
-                mensaje.Subject = "Código de verificación - FindIt";
+                var mensaje = new
+                {
+                    from = $"FindIt <{correoEmisor}>",
+                    to = new[] { correo },
+                    subject = "Código de verificación - FindIt",
+                    html = $@"
+                        <div style='font-family: Arial, sans-serif;
+                                    padding: 20px;
+                                    text-align: center;'>
+                            <h2>¡Bienvenido a FindIt!</h2>
 
-                mensaje.Body = $@"
-                    <h2>Bienvenido a FindIt</h2>
-                    <p>Tu código de verificación es:</p>
-                    <h1>{codigo}</h1>
-                    <p>Este código es válido durante 10 minutos.</p>";
+                            <p>Tu código de verificación es:</p>
 
-                mensaje.IsBodyHtml = true;
+                            <h1 style='color: #5b5bd6;
+                                       letter-spacing: 8px;'>
+                                {System.Net.WebUtility.HtmlEncode(codigo)}
+                            </h1>
 
-                using var smtp = new SmtpClient(
-                    "smtp.gmail.com", 587);
+                            <p>
+                                Este código es válido durante
+                                10 minutos.
+                            </p>
 
-                smtp.Credentials = new NetworkCredential(
-                    correoEmisor,
-                    password.Trim()
-                );
+                            <p>Gracias por utilizar FindIt.</p>
+                        </div>"
+                };
 
-                smtp.EnableSsl = true;
-                smtp.Timeout = 30000;
+                var respuesta = await _httpClient.PostAsJsonAsync(
+                    "https://api.resend.com/emails",
+                    mensaje);
 
-                await smtp.SendMailAsync(mensaje);
+                if (!respuesta.IsSuccessStatusCode)
+                {
+                    string error = await respuesta.Content.ReadAsStringAsync();
+
+                    Console.WriteLine(
+                        $"ERROR RESEND: {respuesta.StatusCode} - {error}");
+
+                    throw new Exception(
+                        $"Resend rechazó el envío del correo: {error}");
+                }
+
+                Console.WriteLine(
+                    $"Correo de verificación enviado correctamente a {correo}");
             }
-            catch (SmtpException ex)
+            catch (Exception ex)
             {
                 Console.WriteLine(
-                    $"ERROR SMTP: {ex}");
+                    $"ERROR AL ENVIAR CORREO CON RESEND: {ex}");
 
-                throw new Exception(
-                    $"Error de Gmail SMTP: {ex.Message}", ex);
+                throw;
             }
         }
     }

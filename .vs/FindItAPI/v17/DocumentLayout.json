@@ -3,15 +3,15 @@
   "WorkspaceRootPath": "C:\\FindItAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|solutionrelative:finditapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|c:\\finditapi\\findit-infraestructura\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{46705599-9440-44F4-A754-078A20287242}|FindIt-Infraestructura\\FindIt-Infraestructura.csproj|solutionrelative:findit-infraestructura\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D7F5BB80-8548-43FD-A9CC-F0B38B1FCE2B}|FindItAPI\\FindItAPI.csproj|c:\\finditapi\\finditapi\\controllers\\comunidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -101,17 +101,17 @@
       "DocumentGroups": [
         {
           "DockedHeight": 724,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindItAPI\\Program.cs",
               "RelativeDocumentMoniker": "FindItAPI\\Program.cs",
               "ToolTip": "C:\\FindItAPI\\FindItAPI\\Program.cs",
               "RelativeToolTip": "FindItAPI\\Program.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAADwv0YAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T18:06:26.621Z",
               "IsPinned": true,
@@ -119,26 +119,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "EmailService.cs",
               "DocumentMoniker": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\EmailService.cs",
               "RelativeDocumentMoniker": "FindIt-Infraestructura\\Services\\EmailService.cs",
               "ToolTip": "C:\\FindItAPI\\FindIt-Infraestructura\\Services\\EmailService.cs",
               "RelativeToolTip": "FindIt-Infraestructura\\Services\\EmailService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAwwE4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAswG4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:23:39.007Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "secrets.json",
               "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
               "RelativeDocumentMoniker": "..\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
               "ToolTip": "C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
               "RelativeToolTip": "..\\Users\\Alejandra Sanchez\\AppData\\Roaming\\Microsoft\\UserSecrets\\57d9313f-c11e-4595-ab55-ebc85810a526\\secrets.json",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-07T06:16:17.991Z",
               "EditorCaption": ""
@@ -189,8 +189,7 @@
               "RelativeToolTip": "FindItAPI\\Controllers\\ComunidadesController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T02:29:05.333Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T02:29:05.333Z"
             },
             {
               "$type": "Document",

@@ -75,7 +75,7 @@ builder.Services.AddCors(options =>
 // REGISTRO DE REPOSITORIOS Y SERVICIOS
 builder.Services.AddScoped<IComunidadRepository, ComunidadRepository>();
 builder.Services.AddScoped<IComunidadService, ComunidadService>();
-builder.Services.AddScoped<IEmailService, EmailService>();
+builder.Services.AddHttpClient<IEmailService, EmailService>(); 
 builder.Services.AddScoped<IReporteUsuarioService, ReporteUsuarioService>();
 
 // ALMACENAMIENTO DE IMAGENES EN CLOUDINARY
