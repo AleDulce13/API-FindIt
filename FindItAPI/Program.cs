@@ -77,6 +77,11 @@ builder.Services.AddScoped<IComunidadRepository, ComunidadRepository>();
 builder.Services.AddScoped<IComunidadService, ComunidadService>();
 builder.Services.AddHttpClient<IEmailService, EmailService>(); 
 builder.Services.AddScoped<IReporteUsuarioService, ReporteUsuarioService>();
+builder.Services.AddScoped<IReporteRepository, ReporteRepository>();
+builder.Services.AddScoped<IAlmacenamientoArchivos,CloudinaryStorageService>();
+builder.Services.AddScoped<IReporteRepository, ReporteRepository>();
+builder.Services.AddScoped<IReporteService, ReporteService>();
+builder.Services.AddScoped<IAlmacenamientoArchivos, CloudinaryStorageService>();
 
 // ALMACENAMIENTO DE IMAGENES EN CLOUDINARY
 builder.Services.AddScoped<

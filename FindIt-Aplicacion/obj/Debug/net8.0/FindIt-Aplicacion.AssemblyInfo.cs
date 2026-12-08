@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FindIt-Aplicacion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73402ee3f4efe0da23cb374a5df116dd143f99b9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6ebd5d7570396925b2909c5ebcf58b066c65fda")]
 [assembly: System.Reflection.AssemblyProductAttribute("FindIt-Aplicacion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FindIt-Aplicacion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

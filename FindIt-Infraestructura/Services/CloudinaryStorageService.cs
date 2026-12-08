@@ -52,7 +52,9 @@ namespace FindIt_Infraestructura.Services
             var parametros = new ImageUploadParams
             {
                 File = new FileDescription(nombreArchivo, archivo),
-                Folder = $"findit/comunidades/{carpeta}"
+                Folder = carpeta == "reportes"
+                    ? "findit/reportes"
+                    : $"findit/comunidades/{carpeta}"
             };
 
             var resultado = await _cloudinary.UploadAsync(parametros);

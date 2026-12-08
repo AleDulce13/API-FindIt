@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FindIt-Infraestructura")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38276bf85ef09e1e59dbcbf6fa3416c353c94de9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6ebd5d7570396925b2909c5ebcf58b066c65fda")]
 [assembly: System.Reflection.AssemblyProductAttribute("FindIt-Infraestructura")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FindIt-Infraestructura")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

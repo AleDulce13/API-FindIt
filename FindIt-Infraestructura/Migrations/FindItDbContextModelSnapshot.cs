@@ -74,6 +74,57 @@ namespace FindIt_Infraestructura.Migrations
                     b.ToTable("Comunidades");
                 });
 
+            modelBuilder.Entity("FindIt_Dominio.Entities.Reporte", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("ComunidadId")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Descripcion")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<int>("Estado")
+                        .HasColumnType("integer");
+
+                    b.Property<DateTime>("FechaObjeto")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime>("FechaPublicacion")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("ImagenUrl")
+                        .HasColumnType("text");
+
+                    b.Property<string>("Lugar")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<int>("Tipo")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Titulo")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("UsuarioId")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ComunidadId");
+
+                    b.HasIndex("UsuarioId");
+
+                    b.ToTable("Reportes");
+                });
+
             modelBuilder.Entity("FindIt_Dominio.Entities.ReporteUsuario", b =>
                 {
                     b.Property<int>("Id")
@@ -351,6 +402,25 @@ namespace FindIt_Infraestructura.Migrations
                         .OnDelete(DeleteBehavior.SetNull);
 
                     b.Navigation("AdministradorCreador");
+                });
+
+            modelBuilder.Entity("FindIt_Dominio.Entities.Reporte", b =>
+                {
+                    b.HasOne("FindIt_Dominio.Entities.Comunidad", "Comunidad")
+                        .WithMany()
+                        .HasForeignKey("ComunidadId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("FindIt_Dominio.Entities.Usuario", "Usuario")
+                        .WithMany()
+                        .HasForeignKey("UsuarioId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Comunidad");
+
+                    b.Navigation("Usuario");
                 });
 
             modelBuilder.Entity("FindIt_Dominio.Entities.ReporteUsuario", b =>

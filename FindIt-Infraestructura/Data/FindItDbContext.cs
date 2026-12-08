@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -19,6 +20,8 @@ namespace FindIt_Infraestructura.Data
         public DbSet<Comunidad> Comunidades { get; set; }
 
         public DbSet<ReporteUsuario> ReportesUsuarios { get; set; }
+
+        public DbSet<Reporte> Reportes { get; set; }
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -65,6 +68,17 @@ namespace FindIt_Infraestructura.Data
                 .HasForeignKey(c => c.AdministradorCreadorId)
                 .OnDelete(DeleteBehavior.SetNull);
 
+            builder.Entity<Reporte>()
+                .HasOne(r => r.Usuario)
+                .WithMany()
+                .HasForeignKey(r => r.UsuarioId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<Reporte>()
+                .HasOne(r => r.Comunidad)
+                .WithMany()
+                .HasForeignKey(r => r.ComunidadId)
+                .OnDelete(DeleteBehavior.Restrict);
 
         }
     }
