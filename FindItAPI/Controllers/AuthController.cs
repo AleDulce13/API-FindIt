@@ -121,31 +121,46 @@ namespace FindItAPI.Controllers
                 });
             }
 
-            // ENVIAR CÓDIGO DE VERIFICACIÓN
-            try
-            {
-                await _emailService.EnviarCodigoVerificacionAsync(
-                    correo,
-                    codigo
-                );
-            }
-            catch
-            {
-                await _userManager.DeleteAsync(usuario);
+            // ENVIAR CÓDIGO DE VERIFICACIÓN (O MODO DESARROLLO SI NO HAY CLAVES DE RESEND)
+            string? codigoDemo = null;
+            var tieneResend = !string.IsNullOrWhiteSpace(_configuration["EmailSettings:ApiKey"]) &&
+                              !string.IsNullOrWhiteSpace(_configuration["EmailSettings:Correo"]);
 
-                return StatusCode(500, new
+            if (tieneResend)
+            {
+                try
                 {
-                    mensaje = "No fue posible enviar el correo de verificación. Intenta registrarte nuevamente."
-                });
+                    await _emailService.EnviarCodigoVerificacionAsync(
+                        correo,
+                        codigo
+                    );
+                }
+                catch
+                {
+                    await _userManager.DeleteAsync(usuario);
+
+                    return StatusCode(500, new
+                    {
+                        mensaje = "No fue posible enviar el correo de verificación. Intenta registrarte nuevamente."
+                    });
+                }
+            }
+            else
+            {
+                codigoDemo = codigo;
+                Console.WriteLine($"[FindIt DEV] Código de verificación para {correo}: {codigo}");
             }
 
             return Ok(new
             {
-                mensaje = "Registro realizado correctamente. Revisa tu correo e introduce el código de verificación para activar tu cuenta.",
+                mensaje = codigoDemo == null
+                    ? "Registro realizado correctamente. Revisa tu correo e introduce el código de verificación para activar tu cuenta."
+                    : "Registro realizado en modo desarrollo. Usa el código mostrado para verificar tu cuenta.",
                 usuarioId = usuario.Id,
                 email = usuario.Email,
                 requiereVerificacion = true,
-                requiereAutorizacion = false
+                requiereAutorizacion = false,
+                codigoDemo
             });
         }
 
@@ -256,31 +271,45 @@ namespace FindItAPI.Controllers
                 });
             }
 
-            // ENVIAR CÓDIGO POR CORREO
+            // ENVIAR CÓDIGO POR CORREO (O MODO DESARROLLO SI NO HAY CLAVES DE RESEND)
+            string? codigoDemo = null;
+            var tieneResend = !string.IsNullOrWhiteSpace(_configuration["EmailSettings:ApiKey"]) &&
+                              !string.IsNullOrWhiteSpace(_configuration["EmailSettings:Correo"]);
 
-            try
+            if (tieneResend)
             {
-                await _emailService.EnviarCodigoVerificacionAsync(
-                    correo,
-                    codigo
-                );
-            }
-            catch
-            {
-                await _userManager.DeleteAsync(usuario);
-
-                return StatusCode(500, new
+                try
                 {
-                    mensaje = "No fue posible enviar el correo de verificación. Intenta registrarte nuevamente."
-                });
+                    await _emailService.EnviarCodigoVerificacionAsync(
+                        correo,
+                        codigo
+                    );
+                }
+                catch
+                {
+                    await _userManager.DeleteAsync(usuario);
+
+                    return StatusCode(500, new
+                    {
+                        mensaje = "No fue posible enviar el correo de verificación. Intenta registrarte nuevamente."
+                    });
+                }
+            }
+            else
+            {
+                codigoDemo = codigo;
+                Console.WriteLine($"[FindIt DEV] Código de verificación para {correo}: {codigo}");
             }
 
             return Ok(new
             {
-                mensaje = "Registro realizado. Revisa tu correo e introduce el código de verificación.",
+                mensaje = codigoDemo == null
+                    ? "Registro realizado. Revisa tu correo e introduce el código de verificación."
+                    : "Registro realizado en modo desarrollo. Usa el código mostrado para verificar tu cuenta.",
                 usuarioId = usuario.Id,
                 email = usuario.Email,
-                requiereVerificacion = true
+                requiereVerificacion = true,
+                codigoDemo
             });
         }
 

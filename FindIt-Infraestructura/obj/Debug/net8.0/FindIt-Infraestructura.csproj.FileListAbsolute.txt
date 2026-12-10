@@ -18,3 +18,23 @@ C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.pdb
 C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.genruntimeconfig.cache
 C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\ref\FindIt-Infraestructura.dll
 C:\FindItAPI\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.sourcelink.json
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Infraestructura.deps.json
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Infraestructura.runtimeconfig.json
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Infraestructura.dll
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Infraestructura.pdb
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Aplicacion.dll
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Dominio.dll
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Aplicacion.pdb
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\bin\Debug\net8.0\FindIt-Dominio.pdb
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.csproj.AssemblyReference.cache
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.AssemblyInfo.cs
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.sourcelink.json
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-I.E2855F0A.Up2Date
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.dll
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\refint\FindIt-Infraestructura.dll
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.pdb
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\FindIt-Infraestructura.genruntimeconfig.cache
+C:\Users\ACER\OneDrive\Escritorio\Cuatri 10\AppsWebProgresivas\Findit\Api-FindIt\API-FindIt\FindIt-Infraestructura\obj\Debug\net8.0\ref\FindIt-Infraestructura.dll

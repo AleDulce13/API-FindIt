@@ -20,6 +20,10 @@ namespace FindIt_Infraestructura.Data
 
         public DbSet<ReporteUsuario> ReportesUsuarios { get; set; }
 
+        public DbSet<Objeto> Objetos { get; set; }
+
+        public DbSet<Notificacion> Notificaciones { get; set; }
+
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
@@ -64,6 +68,22 @@ namespace FindIt_Infraestructura.Data
                 .WithMany(u => u.ComunidadesCreadas)
                 .HasForeignKey(c => c.AdministradorCreadorId)
                 .OnDelete(DeleteBehavior.SetNull);
+
+            // RELACIÓN DE OBJETOS PERDIDOS/ENCONTRADOS CON COMUNIDAD Y AUTOR
+            builder.Entity<Objeto>()
+                .HasOne(o => o.Comunidad)
+                .WithMany()
+                .HasForeignKey(o => o.ComunidadId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<Objeto>()
+                .HasOne(o => o.Autor)
+                .WithMany()
+                .HasForeignKey(o => o.AutorId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            builder.Entity<Notificacion>()
+                .HasIndex(n => n.UsuarioEmail);
 
 
         }

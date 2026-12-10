@@ -60,13 +60,15 @@ builder.Services.AddAuthentication(options =>
     };
 });
 
-// CONFIGURACION CORS
+// CONFIGURACION CORS (permite cualquier puerto local en localhost / 127.0.0.1)
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("FindItPolicy", policy =>
     {
         policy
-            .WithOrigins("http://localhost:4200")
+            .SetIsOriginAllowed(origin =>
+                Uri.TryCreate(origin, UriKind.Absolute, out var uri) &&
+                (uri.Host == "localhost" || uri.Host == "127.0.0.1"))
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
@@ -77,6 +79,8 @@ builder.Services.AddScoped<IComunidadRepository, ComunidadRepository>();
 builder.Services.AddScoped<IComunidadService, ComunidadService>();
 builder.Services.AddHttpClient<IEmailService, EmailService>(); 
 builder.Services.AddScoped<IReporteUsuarioService, ReporteUsuarioService>();
+builder.Services.AddScoped<INotificacionService, NotificacionService>();
+builder.Services.AddScoped<IObjetoService, ObjetoService>();
 
 // ALMACENAMIENTO DE IMAGENES EN CLOUDINARY
 builder.Services.AddScoped<
@@ -143,11 +147,18 @@ using (var scope = app.Services.CreateScope())
     var userManager = services
         .GetRequiredService<UserManager<Usuario>>();
 
+    var dbContext = services
+        .GetRequiredService<FindItDbContext>();
+
     await RoleSeeder.SeedRolesAsync(roleManager);
 
     await AdminSistemaSeeder.SeedAdminSistemaAsync(
         userManager,
         builder.Configuration);
+
+    await ComunidadSeeder.SeedComunidadInicialAsync(
+        dbContext,
+        userManager);
 }
 
 // AUTENTICACION Y AUTORIZACION

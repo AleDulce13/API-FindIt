@@ -1,36 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj": {}
+    "C:\\Users\\ACER\\OneDrive\\Escritorio\\Cuatri 10\\AppsWebProgresivas\\Findit\\Api-FindIt\\API-FindIt\\FindIt-Dominio\\FindIt-Dominio.csproj": {}
   },
   "projects": {
-    "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj": {
+    "C:\\Users\\ACER\\OneDrive\\Escritorio\\Cuatri 10\\AppsWebProgresivas\\Findit\\Api-FindIt\\API-FindIt\\FindIt-Dominio\\FindIt-Dominio.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj",
+        "projectUniqueName": "C:\\Users\\ACER\\OneDrive\\Escritorio\\Cuatri 10\\AppsWebProgresivas\\Findit\\Api-FindIt\\API-FindIt\\FindIt-Dominio\\FindIt-Dominio.csproj",
         "projectName": "FindIt-Dominio",
-        "projectPath": "C:\\FindItAPI\\FindIt-Dominio\\FindIt-Dominio.csproj",
-        "packagesPath": "C:\\Users\\Alejandra Sanchez\\.nuget\\packages\\",
-        "outputPath": "C:\\FindItAPI\\FindIt-Dominio\\obj\\",
+        "projectPath": "C:\\Users\\ACER\\OneDrive\\Escritorio\\Cuatri 10\\AppsWebProgresivas\\Findit\\Api-FindIt\\API-FindIt\\FindIt-Dominio\\FindIt-Dominio.csproj",
+        "packagesPath": "C:\\Users\\ACER\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ACER\\OneDrive\\Escritorio\\Cuatri 10\\AppsWebProgresivas\\Findit\\Api-FindIt\\API-FindIt\\FindIt-Dominio\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Alejandra Sanchez\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\ACER\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -45,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.AspNetCore.Authentication.JwtBearer": {
@@ -95,12 +90,26 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.28, 8.0.28]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.28, 8.0.28]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.28, 8.0.28]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "E:\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
